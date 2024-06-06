@@ -8,7 +8,7 @@ Or you just can go through this **link** https://github.com/SimplyFozik/CrossCod
 At CrossCodeProject ZIP archive you have folder, open it  
 After That You`ll See Whole List Of Code Languages Which Can Work With CrossCodeProject  
 ![2169](https://github.com/SimplyFozik/CrossCodeProject/assets/139709686/8b4e33f8-47a9-4fb1-ae62-a3e09925dcf2)  
-The file has a name that is divided into two parts, one part speaks about the CCP, this is the abbreviation CrossCodeProject and the second one tells about which launguage contains this folder  
+The file has a name that is divided into two parts, one part speaks about the **CCP**, this is the abbreviation **CrossCodeProject** and the second one tells about which launguage contains this folder  
 example:  
 CCP_C++ -- CrossCodeProject C++  
 CCP_PY -- CrossCodeProject Python  
