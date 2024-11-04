@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This is _old_ version of wiki, soon it will be reworked!
+
 To get **CrossCodeProject** on your PC, you need to go to the main page: https://github.com/SimplyFozik/CrossCodeProject  
 Then press the **Code** button.  
 ![2167](https://github.com/SimplyFozik/CrossCodeProject/assets/139709686/01c2d11a-6578-42b4-8adf-508a68ff8c8d)  
